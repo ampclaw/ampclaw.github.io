@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OverlayDrawing — Draw over anything on your Mac.</title>
+  <meta name="description" content="OverlayDrawing is a lightweight native macOS menu-bar overlay for drawing on top of any app while screen sharing — six tools, auto-fade laser mode, annotated Markdown notes, and on-device transcripts." />
+  <meta property="og:title" content="OverlayDrawing — Draw over anything on your Mac." />
+  <meta property="og:description" content="A menu-bar annotation overlay for demos and screen sharing, with Markdown note export and on-device transcription." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ampclaw.github.io/overlaydrawing/" />
+  <meta property="og:image" content="https://ampclaw.github.io/assets/overlaydrawing-icon.png" />
+  <link rel="icon" href="../assets/overlaydrawing-icon.png" />
+  <link rel="canonical" href="https://ampclaw.github.io/overlaydrawing/" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="ampclaw products home">
+      <img src="../assets/overlaydrawing-icon.png" alt="OverlayDrawing app icon" />
+      <span>OverlayDrawing</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="../">All products</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">macOS menu-bar app · Public beta</p>
+        <h1>Draw over anything,<br /><span>then keep talking.</span></h1>
+        <p class="lede">A lightweight, native overlay that lets you draw on top of any Mac app — Safari, Keynote, Xcode, Zoom — while screen sharing. Six tools, a floating HUD, auto-fade laser mode, and annotated Markdown notes with on-device transcripts.</p>
+        <p class="zh-lede">轻量原生覆盖层，可在任意 Mac 应用之上直接标注：六种工具、浮动控制条、自动淡出的激光模式，还能将标注画面与录音整理成 Markdown 笔记和本地转写文稿。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/ampclaw/OverlayDrawing/releases/download/v0.2.0-beta/OverlayDrawing.dmg">Download v0.2.0-beta (.dmg)</a>
+          <a class="button secondary" href="https://github.com/ampclaw/OverlayDrawing">View source on GitHub</a>
+        </div>
+        <p class="note">macOS 13+ · Apple silicon · Beta not notarized: open via Privacy &amp; Security → Open Anyway</p>
+      </div>
+
+      <div class="hero-visual" aria-label="OverlayDrawing demo clip">
+        <figure class="demo-frame">
+          <img src="../assets/overlaydrawing-demo.gif" alt="OverlayDrawing demo: drawing strokes over a Mac screen during a live session" />
+          <figcaption>Draw ON, annotate live, press Esc to stop.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Tagline">
+      <p><strong>OverlayDrawing</strong> · Annotate the screen you're sharing. · 让你分享的每一屏，都能圈点。</p>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="eyebrow">What it does</p>
+        <h2>Point at the screen, without leaving your train of thought.</h2>
+        <p>Built for presentations, demos, and code walkthroughs.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">⌘</div>
+          <h3>One hotkey, any app</h3>
+          <p>⌘⇧D toggles annotating from anywhere; Esc stops. While drawing, quick clicks and scrolling still reach the app underneath.</p>
+          <p class="zh">⌘⇧D 全局开关，Esc 退出；绘制时快速点击与滚动仍可穿透到下层应用。</p>
+        </article>
+        <article class="card">
+          <div class="icon">✏</div>
+          <h3>Six tools &amp; laser fade</h3>
+          <p>Smoothed pen, line, rectangle, circle, arrow, and highlighter — with an auto-fade mode that clears strokes after 1–60 seconds.</p>
+          <p class="zh">平滑笔、直线、矩形、圆形、箭头与荧光笔，支持 1–60 秒自动淡出。</p>
+        </article>
+        <article class="card">
+          <div class="icon">📝</div>
+          <h3>Save Note (⌘⇧S)</h3>
+          <p>Composites the screen with your strokes, runs on-device OCR, and writes a Markdown note instantly — Apple Intelligence enriches it in the background.</p>
+          <p class="zh">合成标注截图并在本地 OCR，立即写出 Markdown 笔记，后台再由 Apple Intelligence 补充要点。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎙</div>
+          <h3>Transcribe (⌃⌥⌘T)</h3>
+          <p>Records microphone and Mac system audio together, transcribes both on device, and saves a standalone Markdown transcript.</p>
+          <p class="zh">同时录制麦克风与系统音频，全部在本地转写，输出独立的 Markdown 文稿。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Annotate in three moves.</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span>1</span>
+          <div><h3>Toggle drawing</h3><p>⌘⇧D from any app. Drag to draw, hold still half a second for a dot, and hold ⌥ anytime for the normal mouse.</p></div>
+        </li>
+        <li>
+          <span>2</span>
+          <div><h3>Annotate live</h3><p>Pick a tool and color from the floating HUD while presenting; export a composited PNG in one click.</p></div>
+        </li>
+        <li>
+          <span>3</span>
+          <div><h3>Save the knowledge</h3><p>⌘⇧S writes an annotated Markdown note with OCR transcript and AI-enriched summary; ⌃⌥⌘T records and transcribes the room.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="privacy" class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">Privacy by design</p>
+        <h2>Everything happens on this Mac.</h2>
+      </div>
+      <div class="grid two">
+        <article class="card"><h3>On-device recognition</h3><p>All OCR, speech recognition, and generation run locally — no screen content, note data, or audio is uploaded.</p></article>
+        <article class="card"><h3>Notes without AI</h3><p>The deterministic Markdown note saves with image, transcript, highlights, and references even without Apple Intelligence.</p></article>
+        <article class="card"><h3>Explicit permissions</h3><p>Accessibility for the hotkey, Screen Recording for composites — requested once, with clear recovery paths.</p></article>
+        <article class="card"><h3>Temporary audio</h3><p>Raw audio lives only in a temp directory and is deleted after the transcript saves or on next launch.</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <p class="eyebrow">Public beta</p>
+        <h2>Annotate your next demo.</h2>
+        <p>Download the beta DMG, or build from source on GitHub.</p>
+      </div>
+      <a class="button primary large" href="https://github.com/ampclaw/OverlayDrawing/releases/download/v0.2.0-beta/OverlayDrawing.dmg">Download beta (.dmg)</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand">
+      <img src="../assets/overlaydrawing-icon.png" alt="" />
+      <span>OverlayDrawing</span>
+    </div>
+    <p>© <span id="year"></span> OverlayDrawing. · <a href="../">ampclaw products</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
