@@ -480,7 +480,6 @@ footer p a:hover { color: var(--teal); }
 }
 .feedback-form .hint { margin: 0; color: var(--muted); font-size: 13px; }
 .feedback-form .hint a { color: var(--teal-dark); font-weight: 650; }
-.hp { display: none; }
 .form-error { margin: 0; color: #b3261e; font-weight: 700; font-size: 14px; }
 .feedback-form.show-errors :invalid { border-color: #c0392b; background: #fff6f5; }
 
