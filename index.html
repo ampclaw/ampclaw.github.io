@@ -126,12 +126,12 @@
         <h2>Tell us what to build next.</h2>
         <p>Report a bug, request early access, or pitch something brand new — we read every message. · 报告问题、申请体验，或提出全新创意，每一条我们都会读。</p>
       </div>
-      <form class="feedback-form" action="https://formsubmit.co/ampclaw@outlook.com" method="POST" aria-label="Feedback and ideas form 反馈与想法表单">
+      <form class="feedback-form" id="feedback-form" action="https://formsubmit.co/ampclaw@outlook.com" method="POST" aria-label="Feedback and ideas form 反馈与想法表单">
         <input type="hidden" name="_subject" value="ampclaw feedback" />
         <input type="hidden" name="_template" value="table" />
         <input type="hidden" name="_captcha" value="true" />
         <input type="hidden" name="_next" value="https://ampclaw.github.io/?feedback=thanks" />
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <div class="form-row">
           <div class="field">
             <label for="fb-product">Product 产品</label>
@@ -163,6 +163,7 @@
           <label for="fb-email">Email (optional) 邮箱（选填）</label>
           <input id="fb-email" type="email" name="_replyto" autocomplete="email" placeholder="you@example.com — only if you want a reply 仅用于回复" />
         </div>
+        <p class="form-error" id="fb-error" role="alert" hidden>Please complete the highlighted fields — the message needs at least 10 characters. 请补全标红的字段：留言至少 10 个字。</p>
         <button class="button primary large" type="submit">Send feedback 提交反馈</button>
         <p class="hint">Sends via FormSubmit to ampclaw@outlook.com · 提交后将发送至 ampclaw@outlook.com · Or email <a href="mailto:ampclaw@outlook.com">ampclaw@outlook.com</a> directly.</p>
       </form>
@@ -200,6 +201,27 @@
           if (typeSelect.options[j].value === type) { typeSelect.value = type; break; }
         }
       }
+    })();
+    (function () {
+      var form = document.getElementById('feedback-form');
+      if (!form) return;
+      var err = document.getElementById('fb-error');
+      form.addEventListener('submit', function (e) {
+        if (form.checkValidity()) {
+          if (err) err.hidden = true;
+          form.classList.remove('show-errors');
+          return;
+        }
+        e.preventDefault();
+        form.classList.add('show-errors');
+        if (err) err.hidden = false;
+        var firstInvalid = form.querySelector(':invalid');
+        if (firstInvalid) firstInvalid.focus();
+      });
+      form.addEventListener('input', function () {
+        form.classList.remove('show-errors');
+        if (err) err.hidden = true;
+      });
     })();
   </script>
 </body>
