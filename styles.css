@@ -343,6 +343,41 @@ footer {
 .bar { height: 8px; border-radius: 999px; background: #d7e9e2; margin-top: 8px; position: relative; overflow: hidden; }
 .bar span { position: absolute; top: 0; bottom: 0; left: 0; width: 62%; background: var(--teal); border-radius: 999px; }
 
+.oracle-card {
+  background: #0d1621;
+  color: #f8e7b8;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+.oracle-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 12px;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+.oracle-head small { color: rgba(248, 231, 184, 0.68); font-weight: 600; }
+.hex-lines { display: grid; gap: 6px; padding: 6px 12px; }
+.hex-lines .yang {
+  display: block;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f59e0b, #ffd66f);
+}
+.oracle-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 10px;
+  font-size: 10px;
+  color: #a9d9cb;
+  font-weight: 650;
+}
+
 .window {
   width: 100%;
   max-width: 640px;
