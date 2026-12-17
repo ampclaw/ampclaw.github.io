@@ -444,3 +444,57 @@ footer p a:hover { color: var(--teal); }
   html { scroll-behavior: auto; }
   .button:hover, .product-card:hover { transform: none; }
 }
+
+/* Feedback form */
+.feedback-banner {
+  margin: 18px 8vw 0;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: var(--mint);
+  color: var(--teal-dark);
+  font-weight: 650;
+  border: 1px solid rgba(18, 128, 110, 0.25);
+}
+.feedback-form { max-width: 760px; display: grid; gap: 18px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 700; font-size: 14px; }
+.feedback-form select,
+.feedback-form textarea,
+.feedback-form input {
+  font: inherit;
+  font-size: 16px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  width: 100%;
+}
+.feedback-form textarea { resize: vertical; min-height: 130px; }
+.feedback-form select:focus-visible,
+.feedback-form textarea:focus-visible,
+.feedback-form input:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+.feedback-form .hint { margin: 0; color: var(--muted); font-size: 13px; }
+.feedback-form .hint a { color: var(--teal-dark); font-weight: 650; }
+.hp { display: none; }
+
+.card-link { display: flex; flex-direction: column; gap: 6px; color: inherit; flex: 1; }
+.product-feedback {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--teal-dark);
+}
+.product-feedback:hover { color: var(--teal); }
+
+@media (max-width: 980px) {
+  .form-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .feedback-banner { margin: 12px 20px 0; }
+  .feedback-form select, .feedback-form textarea, .feedback-form input { font-size: 16px; }
+}

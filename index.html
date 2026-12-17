@@ -23,10 +23,14 @@
     <nav aria-label="Main navigation">
       <a href="#products">Products</a>
       <a href="#about">About</a>
+      <a href="#feedback">Feedback</a>
     </nav>
   </header>
 
   <main id="top">
+    <div id="feedback-banner" class="feedback-banner" role="status" aria-live="polite" hidden>
+      <strong>Thank you! 谢谢！</strong> Your feedback is on its way to ampclaw@outlook.com — we read every message. 你的反馈已发出，我们会认真阅读每一条。
+    </div>
     <section class="directory-hero">
       <p class="eyebrow">Product directory · 产品目录</p>
       <h1>Things we're building.</h1>
@@ -44,46 +48,61 @@
         <p>Pick a product below to see the full story. · 点击进入各产品详情页。</p>
       </div>
       <div class="grid products">
-        <a class="card product-card" href="movemate/">
-          <img class="product-icon" src="assets/app-icon-1024.png" alt="MoveMate app icon" />
-          <h3>MoveMate 动伴</h3>
-          <p>Your AI movement companion. Pose-aware follow-along coaching with real-time voice cues, processed entirely on device.</p>
-          <p class="zh">AI 动作教练：跟练参考视频，实时语音纠错，全程本地处理。</p>
-          <p class="product-tags"><span>iPhone</span><span>macOS</span><span>Prototype</span></p>
-          <p class="product-cta">View product →</p>
-        </a>
-        <a class="card product-card" href="spending-agent/">
-          <img class="product-icon" src="assets/spending-agent-icon.png" alt="Spending Agent app icon" />
-          <h3>Spending Agent</h3>
-          <p>Receipts in, insight out: receipt itemization, grocery budgets, HSA/FSA planning, and tax-ready medical records — parsed on device.</p>
-          <p class="zh">小票变清单：预算、HSA/FSA 与报税记录，全部本地解析。</p>
-          <p class="product-tags"><span>iPhone</span><span>On-device AI</span><span>Prototype</span></p>
-          <p class="product-cta">View product →</p>
-        </a>
-        <a class="card product-card" href="bookwise/">
-          <img class="product-icon" src="assets/bookwise-icon.png" alt="Bookwise app icon" />
-          <h3>Bookwise</h3>
-          <p>A reading companion that turns technical books and PDFs into tutor lessons, document chat, and narrated takeaways.</p>
-          <p class="zh">阅读伴侣：把技术书籍与 PDF 变成讲解、问答与有声课程。</p>
-          <p class="product-tags"><span>macOS</span><span>iPadOS</span><span>Beta</span></p>
-          <p class="product-cta">View product →</p>
-        </a>
-        <a class="card product-card" href="overlaydrawing/">
-          <img class="product-icon" src="assets/overlaydrawing-icon.png" alt="OverlayDrawing app icon" />
-          <h3>OverlayDrawing</h3>
-          <p>A menu-bar overlay for drawing over any Mac app while screen sharing, with Markdown note export and on-device transcripts.</p>
-          <p class="zh">菜单栏标注工具：在任意应用上圈点，导出 Markdown 笔记与本地转写。</p>
-          <p class="product-tags"><span>macOS</span><span>Public beta</span><span>.dmg</span></p>
-          <p class="product-cta">View product →</p>
-        </a>
-        <a class="card product-card" href="iching/">
-          <img class="product-icon" src="assets/iching-icon.png" alt="I Ching app icon" />
-          <h3>I Ching 周易 · 易经</h3>
-          <p>Interactive I Ching oracle and classics reader with three casting rituals, five-fold hexagram analysis, 64-hexagram matrix, and Web Audio.</p>
-          <p class="zh">周易占筮与经典研读：三种起卦圣法、五维解卦、六十四卦矩阵与合成声效。</p>
-          <p class="product-tags"><span>Web App</span><span>Bilingual</span><span>Live</span></p>
-          <p class="product-cta">View product →</p>
-        </a>
+        <article class="card product-card">
+          <a class="card-link" href="movemate/">
+            <img class="product-icon" src="assets/app-icon-1024.png" alt="MoveMate app icon" />
+            <h3>MoveMate 动伴</h3>
+            <p>Your AI movement companion. Pose-aware follow-along coaching with real-time voice cues, processed entirely on device.</p>
+            <p class="zh">AI 动作教练：跟练参考视频，实时语音纠错，全程本地处理。</p>
+            <p class="product-tags"><span>iPhone</span><span>macOS</span><span>Prototype</span></p>
+            <p class="product-cta">View product →</p>
+          </a>
+          <a class="product-feedback" href="?product=movemate#feedback">Feedback 反馈</a>
+        </article>
+        <article class="card product-card">
+          <a class="card-link" href="spending-agent/">
+            <img class="product-icon" src="assets/spending-agent-icon.png" alt="Spending Agent app icon" />
+            <h3>Spending Agent</h3>
+            <p>Receipts in, insight out: receipt itemization, grocery budgets, HSA/FSA planning, and tax-ready medical records — parsed on device.</p>
+            <p class="zh">小票变清单：预算、HSA/FSA 与报税记录，全部本地解析。</p>
+            <p class="product-tags"><span>iPhone</span><span>On-device AI</span><span>Prototype</span></p>
+            <p class="product-cta">View product →</p>
+          </a>
+          <a class="product-feedback" href="?product=spending-agent#feedback">Feedback 反馈</a>
+        </article>
+        <article class="card product-card">
+          <a class="card-link" href="bookwise/">
+            <img class="product-icon" src="assets/bookwise-icon.png" alt="Bookwise app icon" />
+            <h3>Bookwise</h3>
+            <p>A reading companion that turns technical books and PDFs into tutor lessons, document chat, and narrated takeaways.</p>
+            <p class="zh">阅读伴侣：把技术书籍与 PDF 变成讲解、问答与有声课程。</p>
+            <p class="product-tags"><span>macOS</span><span>iPadOS</span><span>Beta</span></p>
+            <p class="product-cta">View product →</p>
+          </a>
+          <a class="product-feedback" href="?product=bookwise#feedback">Feedback 反馈</a>
+        </article>
+        <article class="card product-card">
+          <a class="card-link" href="overlaydrawing/">
+            <img class="product-icon" src="assets/overlaydrawing-icon.png" alt="OverlayDrawing app icon" />
+            <h3>OverlayDrawing</h3>
+            <p>A menu-bar overlay for drawing over any Mac app while screen sharing, with Markdown note export and on-device transcripts.</p>
+            <p class="zh">菜单栏标注工具：在任意应用上圈点，导出 Markdown 笔记与本地转写。</p>
+            <p class="product-tags"><span>macOS</span><span>Public beta</span><span>.dmg</span></p>
+            <p class="product-cta">View product →</p>
+          </a>
+          <a class="product-feedback" href="?product=overlaydrawing#feedback">Feedback 反馈</a>
+        </article>
+        <article class="card product-card">
+          <a class="card-link" href="iching/">
+            <img class="product-icon" src="assets/iching-icon.png" alt="I Ching app icon" />
+            <h3>I Ching 周易 · 易经</h3>
+            <p>Interactive I Ching oracle and classics reader with three casting rituals, five-fold hexagram analysis, 64-hexagram matrix, and Web Audio.</p>
+            <p class="zh">周易占筮与经典研读：三种起卦圣法、五维解卦、六十四卦矩阵与合成声效。</p>
+            <p class="product-tags"><span>Web App</span><span>Bilingual</span><span>Live</span></p>
+            <p class="product-cta">View product →</p>
+          </a>
+          <a class="product-feedback" href="?product=iching#feedback">Feedback 反馈</a>
+        </article>
         <article class="card product-card placeholder">
           <div class="icon">＋</div>
           <h3>More coming soon</h3>
@@ -97,8 +116,56 @@
       <div class="section-head">
         <p class="eyebrow">About</p>
         <h2>Small tools, done on-device.</h2>
-        <p>Questions, feedback, or early access requests for any product: <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+        <p>Questions, feedback, or early access requests for any product: <a href="mailto:ampclaw@outlook.com">ampclaw@outlook.com</a>, or use the <a href="#feedback">feedback form</a> below.</p>
       </div>
+    </section>
+
+    <section id="feedback" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Feedback &amp; ideas · 反馈与想法</p>
+        <h2>Tell us what to build next.</h2>
+        <p>Report a bug, request early access, or pitch something brand new — we read every message. · 报告问题、申请体验，或提出全新创意，每一条我们都会读。</p>
+      </div>
+      <form class="feedback-form" action="https://formsubmit.co/ampclaw@outlook.com" method="POST" aria-label="Feedback and ideas form 反馈与想法表单">
+        <input type="hidden" name="_subject" value="ampclaw feedback" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="true" />
+        <input type="hidden" name="_next" value="https://ampclaw.github.io/?feedback=thanks" />
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="form-row">
+          <div class="field">
+            <label for="fb-product">Product 产品</label>
+            <select id="fb-product" name="product" required>
+              <option value="movemate">MoveMate 动伴</option>
+              <option value="spending-agent">Spending Agent</option>
+              <option value="bookwise">Bookwise</option>
+              <option value="overlaydrawing">OverlayDrawing</option>
+              <option value="iching">I Ching 易经</option>
+              <option value="new-idea">New idea 新创意</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fb-type">Feedback type 反馈类型</label>
+            <select id="fb-type" name="type" required>
+              <option value="idea">Idea 想法</option>
+              <option value="bug">Bug 问题</option>
+              <option value="early-access">Early access 抢先体验</option>
+              <option value="other">Other 其他</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fb-message">Message 留言 (required 必填)</label>
+          <textarea id="fb-message" name="message" rows="5" required minlength="10" maxlength="2000" aria-describedby="fb-message-hint" placeholder="What problem, for whom, how often? · 什么问题、给谁用、多久一次？"></textarea>
+          <p class="hint" id="fb-message-hint">Describe the problem, who it affects, and how often it happens. 请具体描述问题、影响的人与出现频率。</p>
+        </div>
+        <div class="field">
+          <label for="fb-email">Email (optional) 邮箱（选填）</label>
+          <input id="fb-email" type="email" name="_replyto" autocomplete="email" placeholder="you@example.com — only if you want a reply 仅用于回复" />
+        </div>
+        <button class="button primary large" type="submit">Send feedback 提交反馈</button>
+        <p class="hint">Sends via FormSubmit to ampclaw@outlook.com · 提交后将发送至 ampclaw@outlook.com · Or email <a href="mailto:ampclaw@outlook.com">ampclaw@outlook.com</a> directly.</p>
+      </form>
     </section>
   </main>
 
@@ -112,6 +179,28 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var banner = document.getElementById('feedback-banner');
+      if (params.get('feedback') === 'thanks' && banner) {
+        banner.hidden = false;
+        window.history.replaceState(null, '', window.location.pathname);
+      }
+      var product = params.get('product');
+      var productSelect = document.getElementById('fb-product');
+      if (product && productSelect) {
+        for (var i = 0; i < productSelect.options.length; i++) {
+          if (productSelect.options[i].value === product) { productSelect.value = product; break; }
+        }
+      }
+      var type = params.get('type');
+      var typeSelect = document.getElementById('fb-type');
+      if (type && typeSelect) {
+        for (var j = 0; j < typeSelect.options.length; j++) {
+          if (typeSelect.options[j].value === type) { typeSelect.value = type; break; }
+        }
+      }
+    })();
   </script>
 </body>
 </html>
