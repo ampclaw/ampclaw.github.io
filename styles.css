@@ -405,6 +405,67 @@ footer {
 .win-side h4 { margin: 0 0 10px; font-size: 11px; color: var(--teal-dark); letter-spacing: 0.08em; text-transform: uppercase; }
 .win-caption { margin-top: 10px; color: #eafff7; font-size: 12px; font-weight: 700; text-align: center; }
 
+.screen-timer-preview {
+  width: 100%;
+  max-width: 500px;
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid rgba(18, 128, 110, 0.12);
+  border-radius: 32px;
+  background: linear-gradient(145deg, #eef8f3, #fff8df);
+  box-shadow: var(--shadow);
+}
+.screen-timer-preview > img {
+  width: 118px;
+  height: 118px;
+  border-radius: 28px;
+  box-shadow: 0 16px 34px rgba(13, 80, 72, 0.2);
+}
+.screen-timer-menu {
+  width: 100%;
+  max-width: 370px;
+  padding: 18px;
+  border: 1px solid rgba(13, 31, 40, 0.1);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 14px 32px rgba(13, 80, 72, 0.12);
+}
+.screen-timer-menu-title {
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-weight: 800;
+}
+.screen-timer-menu-title span {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.screen-timer-menu > div:not(.screen-timer-notice) {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.screen-timer-menu strong { color: var(--ink); text-align: right; }
+.screen-timer-notice {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fff4cf;
+  color: #5a4710;
+  font-size: 13px;
+  font-weight: 700;
+}
+
 .demo-frame { margin: 0; }
 .demo-frame img, .demo-frame video {
   width: 100%;

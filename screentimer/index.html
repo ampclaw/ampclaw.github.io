@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Screen Timer 儿童使用时间 — macOS Family Screen-Time Tool</title>
+  <meta name="description" content="Screen Timer is a bilingual macOS menu-bar app for configurable entertainment limits, local usage logs, and optional on-device browser OCR." />
+  <meta property="og:title" content="Screen Timer 儿童使用时间" />
+  <meta property="og:description" content="A configurable, privacy-minded macOS menu-bar screen-time prototype for families." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ampclaw.github.io/screentimer/" />
+  <meta property="og:image" content="https://ampclaw.github.io/assets/screen-timer-icon.png" />
+  <link rel="icon" href="../assets/screen-timer-icon.png" />
+  <link rel="canonical" href="https://ampclaw.github.io/screentimer/" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="ampclaw products home">
+      <img src="../assets/screen-timer-icon.png" alt="Screen Timer app icon" />
+      <span>Screen Timer <small>儿童使用时间</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="../">All products</a>
+      <a href="../?product=screen-timer#feedback">Feedback</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#limits">Limits</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">macOS Menu Bar App · Prototype · 中英双语</p>
+        <h1>Make screen time<br /><span>easier to manage.</span></h1>
+        <p class="lede">Screen Timer helps families set clear limits for games and videos. It tracks configured apps, gives reminders, keeps local usage logs, and can optionally use on-device OCR for browser windows.</p>
+        <p class="zh-lede">Screen Timer 帮助家庭为游戏和视频设置清晰的使用限制。它识别已配置的应用、发送提醒、本地保存使用记录，也可选择用设备端 OCR 识别浏览器窗口。</p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/ampclaw/screen-timer" target="_blank" rel="noopener noreferrer">View source on GitHub</a>
+          <a class="button secondary" href="../?product=screen-timer#feedback">Feedback / 反馈</a>
+        </div>
+        <p class="note">For macOS 14+ · Designed for Mac mini · Build and test instructions in the repository README</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Screen Timer menu bar preview">
+        <div class="screen-timer-preview">
+          <img src="../assets/screen-timer-icon.png" alt="" />
+          <div class="screen-timer-menu">
+            <p class="screen-timer-menu-title">儿童使用时间 <span>Screen Timer</span></p>
+            <div><span>今日娱乐 · Today</span><strong>1 小时 12 分钟</strong></div>
+            <div><span>当前连续 · Streak</span><strong>32 分钟</strong></div>
+            <div class="screen-timer-notice">提醒时间已到 · Time for a break</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip" aria-label="Tagline">
+      <p><strong>Clear limits, local-first by design.</strong> · 清晰规则，优先本地处理。</p>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-head">
+        <p class="eyebrow">What it does</p>
+        <h2>Practical controls for everyday use.</h2>
+        <p>Start with app-based tracking and configure the rules around your family.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">◷</div>
+          <h3>Flexible time limits</h3>
+          <p>Set daily and continuous-use limits, reminder timing, and a countdown. Count games and videos together or separately.</p>
+          <p class="zh">设置每日与连续使用上限、提醒时间和倒计时；游戏与视频可合并或分开计时。</p>
+        </article>
+        <article class="card">
+          <div class="icon">⌘</div>
+          <h3>Configurable app list</h3>
+          <p>Choose which apps count as games or videos. Optional browser OCR checks visible text against your keywords.</p>
+          <p class="zh">自定义游戏和视频应用名单；可选浏览器 OCR 按关键词检查可见文字。</p>
+        </article>
+        <article class="card">
+          <div class="icon">▤</div>
+          <h3>Local usage history</h3>
+          <p>Review recent usage totals by day, application, and category. Settings and logs stay in the current Mac user account.</p>
+          <p class="zh">按日期、应用和类别查看近期使用记录；设置与日志保存在当前 Mac 用户账户中。</p>
+        </article>
+        <article class="card">
+          <div class="icon">◎</div>
+          <h3>Bilingual interface</h3>
+          <p>English and Simplified Chinese UI and reminders follow the macOS language preference.</p>
+          <p class="zh">界面与提醒支持英文和简体中文，并跟随 macOS 语言设置。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" class="section alt">
+      <div class="section-head">
+        <p class="eyebrow">Privacy by design</p>
+        <h2>Keep family data on the Mac.</h2>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Local storage</h3>
+          <p>Usage data, settings, and daily aggregates are stored locally. The parent PIN credential is a salted hash stored in macOS Keychain.</p>
+          <p class="zh">使用数据、设置和每日汇总保存在本机；家长 PIN 的加盐哈希保存在 macOS 钥匙串中。</p>
+        </article>
+        <article class="card">
+          <h3>Optional browser OCR</h3>
+          <p>OCR is off by default and requires Screen Recording permission. Captures and recognized text are processed locally and are not saved.</p>
+          <p class="zh">浏览器 OCR 默认关闭，需授权屏幕录制；截图与识别文字仅在本机处理，不会保存。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="limits" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Prototype limits</p>
+        <h2>Know what it can—and cannot—enforce.</h2>
+        <p>Screen Timer is an early prototype, not a tamper-proof parental-control system.</p>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Enforcement needs Mac mini testing</h3>
+          <p>After the countdown, it tries a login-window logout request, then GUI-session termination, then force-quits configured entertainment apps. The first two methods are unverified on macOS 27. Force-quitting may lose unsaved work.</p>
+          <p class="zh">倒计时结束后依次尝试退出登录、结束图形会话、强制退出名单中的娱乐应用。前两种方式尚未在 macOS 27 上验证；强制退出可能导致未保存内容丢失。</p>
+        </article>
+        <article class="card">
+          <h3>Account permissions matter</h3>
+          <p>The app and Launch Agent run as the signed-in macOS user. An administrator can quit the app, change its files, or remove the Launch Agent. A standard child account is harder to bypass, but parent supervision is still needed.</p>
+          <p class="zh">应用和启动代理以当前 macOS 用户身份运行。管理员仍可退出应用、修改文件或删除启动代理；建议儿童使用标准账户，并由家长监督。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <p class="eyebrow">Open source · 开源</p>
+        <h2>Build it and try it on your Mac.</h2>
+        <p>Find setup instructions, current status, and the latest implementation in the GitHub repository.</p>
+      </div>
+      <a class="button primary large" href="https://github.com/ampclaw/screen-timer" target="_blank" rel="noopener noreferrer">View repository →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand footer-brand">
+      <img src="../assets/screen-timer-icon.png" alt="" />
+      <span>Screen Timer <small>儿童使用时间</small></span>
+    </div>
+    <p>© <span id="year"></span> Screen Timer · Products: <a href="../movemate/">MoveMate</a> · <a href="../spending-agent/">Spending Agent</a> · <a href="../bookwise/">Bookwise</a> · <a href="../overlaydrawing/">OverlayDrawing</a> · <a href="../iching/">I Ching</a> · <a href="../screentimer/" aria-current="page">Screen Timer</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
